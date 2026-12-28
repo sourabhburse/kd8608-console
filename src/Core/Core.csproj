@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><AssemblyName>Kd8608.Core</AssemblyName><RootNamespace>Kd8608.Core</RootNamespace></PropertyGroup>
+  <ItemGroup><PackageReference Include="System.IO.Ports" Version="9.0.10" /></ItemGroup>
+</Project>

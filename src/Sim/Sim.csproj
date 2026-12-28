@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><AssemblyName>kd8608-sim</AssemblyName><RootNamespace>Kd8608.Sim</RootNamespace></PropertyGroup>
+  <ItemGroup><ProjectReference Include="..\Core\Core.csproj" /></ItemGroup>
+</Project>

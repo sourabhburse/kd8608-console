@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+dist/
+TestResults/
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.user
+
+# The supplier's firmware and settings files, and backups read from a modem
+*.eif
+*.eaf
+*.ecf
+*.ecft
+*.pdt
+*.pdtt
